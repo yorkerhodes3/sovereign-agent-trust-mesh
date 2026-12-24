@@ -1,0 +1,11 @@
+# Checks portfolio.json for https://yorkerhodes3.github.io/portfolio/ (Portfolio Kit; no secrets)
+name: Portfolio record
+on:
+  pull_request:
+    paths: ['portfolio.json', '.portfolio/**', '.github/skills/portfolio-record/**', '.claude/skills/portfolio-record/**', '.agents/skills/portfolio-record/**', '.github/workflows/portfolio.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    uses: yorkerhodes3/portfolio/.github/workflows/portfolio-record.yml@kit-v0
