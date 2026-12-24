@@ -2,7 +2,7 @@
   "$schema": "https://yorkerhodes3.github.io/portfolio/schema/portfolio.schema.json",
   "schemaVersion": 1,
   "id": "sovereign-agent-trust-mesh",
-  "title": "Sovereign Agent Trust Mesh",
+  "title": "Sovereign Agent Trust Mesh (SATM)",
   "repo": "yorkerhodes3/sovereign-agent-trust-mesh",
   "summary": "A prototype trust fabric that lets AI agents in different organizations verify who owns an agent, what authority it holds and what it has done, by joining Google SAM with ERC-8004 and ERC-8226 registries.",
   "kind": "infrastructure",
